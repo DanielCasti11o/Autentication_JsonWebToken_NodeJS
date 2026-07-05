@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Zona Protegida</title>
+</head>
+<body>
+    <h1>¡Bienvenido a la zona protegida, <%= username %>!</h1>
+
+    <!-- 💡 FORMULARIO DE LOGOUT -->
+    <form action="/logout" method="POST">
+        <button type="submit" style="background-color: #ff4d4d; color: white; border: none; padding: 8px 16px; cursor: pointer; border-radius: 4px;">
+            Cerrar Sesión
+        </button>
+    </form>
+</body>
+</html>
